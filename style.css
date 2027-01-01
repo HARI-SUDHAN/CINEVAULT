@@ -540,3 +540,5 @@ section.home.swiper{padding:0!important;margin:0!important;width:100%!important;
 @media(max-width:768px){section.home.swiper{height:320px!important;max-height:320px}.home .swiper-slide{align-items:flex-end!important}}
 
 @media(max-width:768px){section.home.swiper,.home .swiper-wrapper,.home .swiper-slide{height:320px!important;max-height:320px!important}.home .swiper-slide img{position:absolute!important;top:0!important;left:0!important;width:100%!important;height:320px!important;max-height:320px!important;object-fit:contain!important;object-position:center!important}}
+
+@media(max-width:768px){.home .swiper-slide img{margin-top:-320px!important}}
