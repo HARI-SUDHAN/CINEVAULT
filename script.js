@@ -54,3 +54,6 @@ container.addEventListener("mousemove", (e) => {
 
 
 
+
+// Hamburger page list
+(function(){var m=document.getElementById('menu-icon'),n=document.querySelector('header .navbar');if(m&&n){m.addEventListener('click',function(){n.classList.toggle('show')});n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('show')})})}})();
