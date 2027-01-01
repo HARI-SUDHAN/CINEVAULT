@@ -311,3 +311,5 @@ html,body{max-width:100%;overflow-x:hidden}img{max-width:100%!important;height:a
 @media(max-width:480px){.footer-container{grid-template-columns:1fr!important;text-align:center!important}}
 
 .box .box-img{aspect-ratio:2/3!important;overflow:hidden!important;border-radius:12px}.box .box-img img{width:100%!important;height:100%!important;object-fit:cover!important;display:block}
+
+@media(max-width:768px){.explore-container,.explore-box,.card-container{display:flex!important;flex-direction:column!important;gap:16px!important;padding:16px!important}.explore-container a,.explore-box,.card{width:100%!important;max-width:100%!important;min-width:0!important;text-align:center!important}}
