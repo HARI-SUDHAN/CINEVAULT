@@ -237,3 +237,5 @@ html,body{max-width:100%;overflow-x:hidden}img{max-width:100%!important;height:a
 @media(max-width:480px){.footer-container{grid-template-columns:1fr!important;text-align:center!important}}
 
 .wishlist-card{padding:12px!important;border:1px solid #333!important;border-radius:14px!important;background:#111!important;display:flex!important;flex-direction:column!important;gap:8px;overflow:hidden}.wishlist-card .box-img{aspect-ratio:2/3;overflow:hidden;border-radius:10px}.wishlist-card .box-img img{width:100%!important;height:100%!important;object-fit:cover!important;display:block}.wishlist-card .remove-btn{margin-top:auto!important;width:100%!important;box-sizing:border-box}
+
+}}.wishlist-card{align-items:center!important;text-align:center!important}.wishlist-card .remove-btn{width:auto!important;align-self:center!important;margin:8px auto 4px!important;padding:6px 18px!important;font-size:13px!important;border-radius:8px!important;background:#e50914!important;color:#fff!important;border:0!important;cursor:pointer!important;display:block!important}header .navbar.show{transform:translateY(0)!important}
