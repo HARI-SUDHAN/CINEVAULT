@@ -529,3 +529,8 @@ section.home.swiper{padding:0!important;margin:0!important;width:100%!important;
  .footer-bottom,.copyright{text-align:center!important;padding:16px!important}
 }
 @media(max-width:480px){section.home.swiper{height:430px!important;max-height:430px}.footer-container{grid-template-columns:1fr!important;text-align:center!important}.footer .social{justify-content:center!important}}
+
+.home .swiper-slide::before{display:none!important;content:none!important}
+#movies .movies-container{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(180px,1fr))!important;overflow:visible!important;gap:18px!important}
+#movies .box{flex:none!important;width:auto!important}
+@media(max-width:768px){#movies .movies-container{grid-template-columns:1fr 1fr!important;gap:14px!important}#movies .box img{width:100%;aspect-ratio:2/3;height:auto!important;object-fit:cover}.home .swiper-slide img{object-fit:contain!important;background:radial-gradient(circle,#222,#000)}}
