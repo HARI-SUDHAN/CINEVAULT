@@ -534,3 +534,5 @@ section.home.swiper{padding:0!important;margin:0!important;width:100%!important;
 #movies .movies-container{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(180px,1fr))!important;overflow:visible!important;gap:18px!important}
 #movies .box{flex:none!important;width:auto!important}
 @media(max-width:768px){#movies .movies-container{grid-template-columns:1fr 1fr!important;gap:14px!important}#movies .box img{width:100%;aspect-ratio:2/3;height:auto!important;object-fit:cover}.home .swiper-slide img{object-fit:contain!important;background:radial-gradient(circle,#222,#000)}}
+
+@media(max-width:768px){.home .swiper-slide{display:flex!important;align-items:center!important;justify-content:center!important}.home .swiper-slide img{position:relative!important;inset:auto!important;width:100%!important;height:auto!important;max-height:100%!important;object-fit:contain!important}}
